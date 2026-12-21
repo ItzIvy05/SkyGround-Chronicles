@@ -69,7 +69,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/ItzIvy05/SkyGround-Chronicles/main/Resources/Lumina2.jpg",
       "readme": "https://itzivy05.github.io/Workshop/readme.html",
-      "download": "https://authored-files.wabbajack.org/Lumina.wabbajack_264b42d9-5303-4fca-8b78-71707479312f",
+      "download": "https://authored-files.wabbajack.org/Lumina.wabbajack_2364af63-a4a7-409d-80b9-80af7615d611",
       "machineURL": "Lumina",
       "discordURL": "https://discord.gg/GgkPMBMTrS",
       "websiteURL": "",
@@ -81,17 +81,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "7L3ckrMq8Ik=",
-      "Size": 912818725,
+      "Hash": "5Bbpqv8SfGs=",
+      "Size": 912819435,
       "NumberOfArchives": 2691,
-      "SizeOfArchives": 170158956289,
+      "SizeOfArchives": 170160408075,
       "NumberOfInstalledFiles": 313552,
-      "SizeOfInstalledFiles": 243625816517,
-      "TotalSize": 413784772806
+      "SizeOfInstalledFiles": 243621052013,
+      "TotalSize": 413781460088
     },
-    "version": "1.0.1",
+    "version": "1.0.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-21T02:27:07.0813107Z",
+    "dateUpdated": "2026-12-21T03:56:49.1902923Z",
     "repositoryName": ""
   }
 ]
